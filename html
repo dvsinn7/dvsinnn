@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosso Amor 💖</title>
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<style>
+body { margin:0; font-family:'Segoe UI',sans-serif; background:linear-gradient(120deg,#ffdde1,#ee9ca7); overflow-x:hidden; }
+.heart{ position:fixed; top:-10px; color:#ff4d6d; animation:fall linear infinite; }
+@keyframes fall{ to{ transform:translateY(100vh);} }
+header{ text-align:center; padding:80px 20px; color:white; }
+h1{ font-size:3rem; animation:float 3s infinite ease-in-out; }
+@keyframes float{0%{transform:translateY(0);}50%{transform:translateY(-10px);}100%{transform:translateY(0);}}
+.section{ min-height:100vh; display:flex; justify-content:center; align-items:center; padding:40px 20px; }
+.card{ background:rgba(255,255,255,0.95); padding:30px; border-radius:20px; max-width:650px; text-align:center; box-shadow:0 10px 30px rgba(0,0,0,0.2);} 
+.btn{ margin-top:10px; padding:12px 25px; border-radius:30px; background:#ff4d6d; color:white; border:none; cursor:pointer; }
+video{ width:100%; border-radius:15px; margin-top:15px; }
+footer{ text-align:center; padding:30px; color:white; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>💖 Nosso Amor 💖</h1>
+<p>Role para baixo e sinta tudo que eu sinto por você...</p>
+</header>
+
+<!-- MÚSICA -->
+<audio id="musica">
+  <source src="musica.mp3.mp4" type="audio/mpeg">
+</audio>
+
+<div class="section"><div class="card" data-aos="fade-up">
+<h2>💌 Uma mensagem pra você</h2>
+<p>Eu te amo mais do que palavras podem explicar. Você é meu mundo inteiro.</p>
+<button class="btn" onclick="tocarMusica()">💖 Tocar Música</button>
+
+</div></div>
+
+<div class="section"><div class="card" data-aos="fade-up">
+<h2>🎥 Nosso Vídeo</h2>
+<video controls autoplay muted loop>
+  <source src="video.mp4.mp4" type="video/mp4">
+</video>
+</div></div>
+
+<div class="section"><div class="card" data-aos="fade-up">
+<h2>🌍 Eu te amo em várias línguas</h2>
+<p>
+Português: Eu te amo ❤️<br>
+Inglês: I love you ❤️<br>
+Espanhol: Te amo ❤️<br>
+Francês: Je t’aime ❤️<br>
+Italiano: Ti amo ❤️<br>
+Alemão: Ich liebe dich ❤️<br>
+Coreano: 사랑해 ❤️<br>
+Japonês: 愛してる ❤️<br>
+Chinês: 我爱你 ❤️<br>
+Árabe: أحبك ❤️<br>
+Russo: Я тебя люблю ❤️<br>
+Turco: Seni seviyorum ❤️<br>
+Grego: Σ' αγαπώ ❤️<br>
+Sueco: Jag älskar dig ❤️<br>
+Holandês: Ik hou van jou ❤️<br>
+Polonês: Kocham cię ❤️<br>
+Tailandês: ฉันรักคุณ ❤️<br>
+Hebraico: אני אוהב אותך ❤️<br>
+Hindi: मैं तुमसे प्यार करता हूँ ❤️<br>
+Vietnamita: Anh yêu em ❤️
+</p>
+</div></div>
+
+<div class="section"><div class="card" data-aos="fade-up">
+<h2>💜 Amor estilo BTS</h2>
+<p>Se o BTS escrevesse nossa história, seria uma música inesquecível. Você é minha "Euphoria", minha felicidade, minha força. Assim como eles cantam sobre amor verdadeiro, eu sinto isso por você todos os dias. 💜</p>
+</div></div>
+
+<div class="section"><div class="card" data-aos="fade-up">
+<h2>💖 Nosso cantinho de amor</h2>
+<p>
+Você é o melhor capítulo da minha vida.<br>
+Seu sorriso é meu lugar favorito.<br>
+Com você tudo faz sentido.<br>
+Eu escolheria você em todas as vidas.<br>
+Você é meu sonho realizado.<br>
+Te amar é a melhor parte do meu dia.<br><br>
+Quero construir um futuro lindo ao seu lado, passo a passo.<br>
+Imagino nós dois realizando nossos sonhos juntos.<br>
+Cada segundo com você é um pedaço da minha felicidade eterna.
+</p>
+</div></div>
+
+<div class="section"><div class="card" data-aos="fade-up">
+<h2>💘 Pra sempre</h2>
+<p>Não importa o que aconteça, eu sempre vou estar ao seu lado. Meu amor por você só cresce a cada dia.</p>
+</div></div>
+
+<footer><p>Feito com amor 💖</p></footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({duration:1200});
+
+function tocarMusica(){
+  document.getElementById('musica').play();
+}
+
+
+
+setInterval(()=>{
+  const h=document.createElement('div');
+  h.classList.add('heart');
+  h.innerHTML='💖';
+  h.style.left=Math.random()*100+'vw';
+  h.style.animationDuration=(Math.random()*3+2)+'s';
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),5000);
+},300);
+</script>
+
+</body>
+</html>
+
